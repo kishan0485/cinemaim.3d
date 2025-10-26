@@ -1,0 +1,5 @@
+{
+  "name": "Cinematic 3D Image Generator",
+  "description": "Generate semi-realistic 3D images with bold cinematic lighting from a text prompt using the Gemini API.",
+  "requestFramePermissions": []
+}
